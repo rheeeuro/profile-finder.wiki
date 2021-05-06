@@ -6,6 +6,41 @@
 
 ## Webpage Structure
 <kbd><img src="https://user-images.githubusercontent.com/47638660/115106684-3143a580-9fa1-11eb-810b-71e0cf00e006.png" width="700px"></kbd>
+### Global
+- HOME: /
+- JOIN: /join
+- LOGIN: /login
+- LOGOUT: /logout
+- SEARCH: /search
+### Users
+- USERS: /users
+- USER_DETAIL: /:id
+- EDIT_PROFILE: /edit-profile
+- CHANGE_PASSWORD: /change-password
+- ME: /me
+### Recruits
+- RECRUITS: /recruits
+- UPLOAD_RECRUIT: /upload-recruit
+- RECRUIT_DETAIL: /:id
+- EDIT_RECRUIT: /:id/edit
+- DELETE_RECRUIT: /:id/delete
+- APPLY: /:id/apply
+- LIST: /:id/list
+### Resumes
+- RESUMES: /resumes
+- UPLOAD_RESUME: /upload-resume
+- RESUME_DETAIL: /:id
+- EDIT_RESUME: /:id/edit
+- DELETE_RESUME: /:id/delete
+### Github
+- GITHUB: /auth/github
+- GITHUB_CALLBACK: /auth/github/callback
+### Naver
+- NAVER: /auth/naver
+- NAVER_CALLBACK: /auth/naver/callback
+### API
+- API: /api
+- REGISTER_VIEW: /:id/view
 
 ## Backend Pattern
 <kbd><img src="https://user-images.githubusercontent.com/47638660/117342840-a0485600-aede-11eb-9afc-0d4d963cf475.png" width="700px"></kbd>
