@@ -1,6 +1,6 @@
 ## Keywords
 <kbd><img src="https://user-images.githubusercontent.com/47638660/117340504-ed76f880-aedb-11eb-881d-d1fff0253c19.png" width="700px"></kbd>
-* We conducted surveys through various video production companies and video-related communities, and selected five keywords for each male and female.
+* We conducted surveys through various video production companies and [video-related communities](https://www.filmmakers.co.kr/board/8598152), and selected five keywords for each male and female.
 * Female keywords: 귀여운, 섹시한, 우아한, 청순한, 풋풋한
 * Male keywords: 귀여운, 시크한, 섹시한, 시크한, 터프한
 
@@ -44,7 +44,7 @@
 
 ## Backend Pattern
 <kbd><img src="https://user-images.githubusercontent.com/47638660/117342840-a0485600-aede-11eb-9afc-0d4d963cf475.png" width="700px"></kbd>
-* MVC Pattern
+* [MVC Pattern](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
 
 ## Database structure
 ### User
