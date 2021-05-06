@@ -25,31 +25,31 @@
 ## Framework
 
 ### Server
-   - Express: Server construction
-   - helmet: Improved security
-    dotenv: Environment variable setting(security)
+   - [Express](https://expressjs.com/): Server construction
+   - [helmet](https://github.com/helmetjs/helmet): Improved security
+   - [dotenv](https://www.npmjs.com/package/dotenv): Environment variable setting(security)
 
 ### Sign up / Log in
-   - Cookieparser: Save user information (cookies)
-   - Express-session: User information (session) storage and management
-   - passport: user authentication
+   - [Cookieparser](https://www.npmjs.com/package/cookie-parser): Save user information (cookies)
+   - [Express-session](https://www.npmjs.com/package/express-session): User information (session) storage and management
+   - [passport](http://www.passportjs.org/): user authentication
 
 ### Model   
-   - MongoDB: Database
-   - Amazon S3: Store image
-   - mongoose: convert DB to JavaScript object
-   - MongoAtlas: Store database in the cloud
+   - [MongoDB](https://www.mongodb.com/): Database
+   - [Amazon S3](https://aws.amazon.com/ko/s3/): Store image
+   - [mongoose](https://mongoosejs.com/): convert DB to JavaScript object
+   - [MongoAtlas](https://www.mongodb.com/cloud/atlas): Store database in the cloud
 
 ### Web view    
-   - pug: improved reusability of html code
+   - [pug](https://pugjs.org/api/getting-started.html): improved reusability of html code
 
 ### Controller
-   - bodyparser: conveniently extract POST request
-   - Google teachable machine: deep learning model
+   - [bodyparser](https://www.npmjs.com/package/body-parser): conveniently extract POST request
+   - [Google teachable machine](https://teachablemachine.withgoogle.com/): deep learning model
 
 ### Development   
-   - morgan: print log message
-   - babel: compatibility (formerly converted to JavaScript code)
-   - webpack: compatibility (formerly JavaScript, converted to css code)
-   - eslint: syntax error checking
-   - nodemon: automatic server restart when changing files
+   - [morgan](https://www.npmjs.com/package/morgan): print log message
+   - [babel](https://babeljs.io/): compatibility (formerly converted to JavaScript code)
+   - [webpack](https://webpack.js.org/): compatibility (formerly JavaScript, converted to css code)
+   - [eslint](https://eslint.org/): syntax error checking
+   - [nodemon](https://www.npmjs.com/package/nodemon): automatic server restart when changing files
