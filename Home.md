@@ -36,6 +36,9 @@ npm run build
 <kbd><img src="https://user-images.githubusercontent.com/47638660/117346280-827cf000-aee2-11eb-99aa-409e73dda5d7.png" width="700px"></kbd>
 </a>
 
+## Demo Video
+[Video](https://user-images.githubusercontent.com/2025813/121777198-d0fd6880-cbcb-11eb-906c-98d9280c76b4.mp4)
+
 - Keyword Test: https://keyword-test.netlify.app/
 - Github: https://github.com/rheeeuro/keyword-test
 - Use [face-api](https://justadudewhohacks.github.io/face-api.js/docs/index.html) to detect face
