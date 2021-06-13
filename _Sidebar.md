@@ -8,4 +8,5 @@
 * [Idea & Motivation](https://github.com/rheeeuro/profile-finder/wiki/Idea-&-Motivation)
 * [Structure](https://github.com/rheeeuro/profile-finder/wiki/Structure)
 * [Technology](https://github.com/rheeeuro/profile-finder/wiki/Technology)
+* [Marketing Plan](https://github.com/rheeeuro/profile-finder/wiki/Marketing-Plan)
 * [Team Member Information](https://github.com/rheeeuro/profile-finder/wiki/Team-Member-Information)
