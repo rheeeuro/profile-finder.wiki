@@ -5,6 +5,14 @@
 
 Profile-finder is an actor employment service that provides direct connection between the video producer and the actor using [deep learning](https://en.wikipedia.org/wiki/Deep_learning) profile photo analysis. Users can easily filtering profiles using keywords. Our core system is Deep learning keyword filtering using [Google Teachablemachine](https://teachablemachine.withgoogle.com/). This will reduce the time it takes for many video producers to review and filter profiles.
 
+https://profile-finder0.herokuapp.com/
+
+
+## Presentation
+
+[<img src="https://user-images.githubusercontent.com/47638660/121841882-36f80600-cd1a-11eb-8f3b-9e997481b50b.png" width="50%">](https://youtu.be/rwmUBARqEDY)
+
+
 ## Build
 - build in Window
 ```
