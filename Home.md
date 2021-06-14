@@ -9,7 +9,6 @@ https://profile-finder0.herokuapp.com/
 
 
 ## Demo & Presentation
-## Demo Video
 [Video](https://user-images.githubusercontent.com/2025813/121777198-d0fd6880-cbcb-11eb-906c-98d9280c76b4.mp4)   
 
 [<img src="https://user-images.githubusercontent.com/47638660/121841882-36f80600-cd1a-11eb-8f3b-9e997481b50b.png" width="50%">](https://youtu.be/rwmUBARqEDY)
